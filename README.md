@@ -1,107 +1,178 @@
-# Hi, I'm Roshan Kumar
+<div align="center">
 
-Full-stack engineer focused on building production-ready systems — workflow automation, AI-powered applications, and data pipelines that handle real-world messiness reliably.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Roshan+Kumar+%F0%9F%91%8B;GenAI+%26+Full-Stack+Engineer;LLMs+%E2%80%A2+RAG+%E2%80%A2+Tool+Calling;Shipping+real+products+to+real+users" alt="Typing SVG" />
 
-Currently based in Bengaluru. Open to roles at the intersection of AI and systems engineering.
+<p>
+  <a href="https://linksoni.in/"><img src="https://img.shields.io/badge/Soni-linksoni.in-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://rizhu.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-rizhu.netlify.app-111827?style=for-the-badge&logo=netlify&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/roshan-kumar1204/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:roshanhere03@gmail.com"><img src="https://img.shields.io/badge/Email-roshanhere03-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
----
+<img src="https://komarev.com/ghpvc/?username=roshankumar1204&label=Profile%20views&color=6C63FF&style=flat-square" alt="profile views" />
 
-## Stack
-
-**Languages** &nbsp;·&nbsp; Java · Python · JavaScript  
-**Frontend** &nbsp;·&nbsp; React · TypeScript · Tailwind CSS · ReactFlow · TanStack Query · Recharts  
-**Backend** &nbsp;·&nbsp; Node.js · FastAPI · Flask  
-**Databases** &nbsp;·&nbsp; PostgreSQL · MongoDB · Redis  
-**AI / ML** &nbsp;·&nbsp; LangChain · LLMs · scikit-learn · MediaPipe · BiLSTM  
-**Infra** &nbsp;·&nbsp; Docker · AWS · Vercel · Render · Neon  
+</div>
 
 ---
 
-## Projects
+### ⚡ About me
 
-### AI Spend Observability System &nbsp;·&nbsp; [Live](https://ai-usage-ledger.vercel.app/)
-> Multi-vendor AI usage tracking — one trustworthy number for cost, usage, and identity across tools
-
-The hard part of this system isn't the dashboard — it's making messy, inconsistent, late-arriving data from multiple vendors converge into something you can act on without silent failures.
-
-- **Canonical event schema** — every vendor (ChatGPT, Copilot, Cursor) maps into one `AIUsageEvent` shape; adding a new vendor is one new parser file, nothing else changes
-- **Deterministic deduplication** — hashed `dedup_key` per event; same event delivered twice is recognized and skipped, never double-counted
-- **Late-cost backfill** — billing lag treated as a patch on the existing row, not a new duplicate event
-- **Drift detection** — baseline key-paths recorded per vendor on first ingest; any silent field rename or removal raises `DRIFT_DETECTED` instead of quietly writing zeros
-- **Proof-based identity resolution** — the same human appears under different IDs across tools; identities are only linked when there's an explicit recorded proof type, never a fuzzy guess
-- **Snapshot regression harness** — pytest snapshots ensure fixing one vendor's parser can't silently break another's output
-
-`FastAPI` `PostgreSQL` `React` `TypeScript` `TanStack Query` `Recharts` `Neon` `Render` `Vercel`
+```yaml
+name:      Roshan Kumar
+location:  New Delhi, India  (open to relocate)
+focus:     [Generative AI, LLM systems, Full-stack, Mobile]
+shipped:   3 Android apps · 2 live GenAI products · ERP used daily by 150+ employees
+education: MCA 2026 · Presidency University, Bengaluru
+currently: building Soni — AI products for Indian businesses
+learning:  [Kafka, LangGraph, PyTorch]
+```
 
 ---
 
-### Workflow Automation Platform &nbsp;·&nbsp; [Live](https://vectorshift-tau.vercel.app/)
-> Visual AI pipeline editor with drag-and-drop node canvas and real-time DAG validation
+### 🛠️ Tech stack
 
-- Node-based execution pipeline built with React Flow — dynamic, composable, stateful
-- FastAPI backend with DFS cycle detection (3-state node tracking) to validate directed acyclic graphs
-- Returns node count, edge count, and DAG status on every save
-- Workflow persistence, import/export, and execution metadata via REST APIs
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,react,nextjs,tailwind,nodejs,express,fastapi,flask&perline=11" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,firebase,redis,mongodb,tensorflow,sklearn,opencv,docker,gcp,githubactions,vercel,git,linux&perline=14" />
+</p>
 
-`React` `ReactFlow` `FastAPI` `Tailwind CSS`
+<div align="center">
 
----
+| | |
+|---|---|
+| 🤖 **GenAI** | LLMs · RAG · Embeddings · Tool calling (MCP) · Structured outputs · Vision LLMs · LangChain · Gemini |
+| 🧠 **ML / Vision** | TensorFlow / Keras · scikit-learn · OpenCV · MediaPipe · BiLSTM |
+| 📱 **Mobile** | React Native (New Architecture) · Expo · Zustand · BLE native modules |
+| ☁️ **Infra** | Docker · Cloud Run · Cloud Scheduler · Cloud Tasks · GitHub Actions · pytest |
 
-### Soni &nbsp;·&nbsp; [sonii.app](https://sonii.app/home)
-> Voice-activated AI assistant with context-aware responses and personalized auth
-
-- LangChain-powered NLP backend handling weather, Wikipedia, calendar, and web automation via LLM tool calls
-- Passcode-based authentication with PostgreSQL session management — scoped, persistent, secure
-- Google Cloud Text-to-Speech integration for natural audio output
-
-`Flask` `LangChain` `PostgreSQL` `Google Cloud TTS`
+</div>
 
 ---
 
-### Cloner &nbsp;·&nbsp; [cloner.live](https://cloner.live)
-> End-to-end pipeline that converts any live website into clean HTML or React + Tailwind
+### 🚀 Live products
 
-- HTML and CSS semantic analysis preserves layout, content, and design while stripping hydration scripts and trackers
-- Outputs a complete, ready-to-run project with merged components and minimal hallucination
-- Handles both static HTML export and full React component output
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+#### 🧾 [Soni Vault](https://vault.linksoni.in)
+**AI bill management for businesses & CAs**
 
-### ISL Translator — Indian Sign Language
-> Multimodal AI pipeline for real-time gesture-to-Hindi translation
+A vision LLM reads GST bills into validated JSON (GSTIN format, taxable + tax = total). Low-confidence fields go to a review queue, bills are filed to Google Drive, and approved ones go to TallyPrime in one click.
 
-- BiLSTM + MediaPipe for dynamic gesture recognition from video input
-- LLM-based language generation converts gesture predictions into natural Hindi sentences
-- Modular architecture with clean separation between vision, prediction, and generation — designed for API deployment
+`Vision LLM` `Next.js` `Expo` `Google Drive API`
 
-`Python` `BiLSTM` `MediaPipe` `LLMs`
+![Live](https://img.shields.io/badge/status-live-22C55E?style=flat-square)
 
----
+</td>
+<td width="50%" valign="top">
 
-## Experience
+#### 🤝 [Joining Desk](https://linksoni.in/joining-desk/)
+**AI follow-up engine for recruitment agencies**
 
-**Associate Software Engineer** &nbsp;·&nbsp; Mphasis &nbsp;·&nbsp; Mar 2026 – May 2026  
-Built Python data pipelines for enterprise analytics — ingestion, cleaning, feature engineering, and a scikit-learn predictive model on top. Automated the full end-to-end flow, cutting analysis time from hours to minutes.
+Plans daily candidate check-ins, drafts WhatsApp messages and flags drop-off risk. Runs on the Soni LLM engine: MCP-style tool calling, RAG memory, scheduled jobs and **183 pytest tests**.
 
-**Software Developer** &nbsp;·&nbsp; Shubham Engineering &nbsp;·&nbsp; May 2025 – Aug 2025  
-Built and deployed the company's production website. Managed digital compliance workflows for ESIC and PF documentation.
+`Flask` `LangChain` `RAG` `PostgreSQL` `Cloud Run`
 
----
+![Live](https://img.shields.io/badge/status-live-22C55E?style=flat-square)
 
-## Education
-
-**MCA** &nbsp;·&nbsp; Presidency University, Bengaluru &nbsp;·&nbsp; 2024 – 2026 &nbsp;·&nbsp; CGPA 8.9  
-**BCA** &nbsp;·&nbsp; Amity University, Ranchi &nbsp;·&nbsp; 2021 – 2024 &nbsp;·&nbsp; CGPA 7.65
+</td>
+</tr>
+</table>
 
 ---
 
-## Certifications
+### 💼 Experience
 
-AWS SimuLearn: Cloud Practitioner &nbsp;·&nbsp; AWS Training & Certification  
-Java Certified &nbsp;·&nbsp; HackerRank
+| Role | Company | When | Highlights |
+|---|---|---|---|
+| **Contract Software Developer** | [Shubham Engineering](https://shubhameng.in/) | Jul – Dec 2026 | ERP (web + [Android app](https://play.google.com/store/apps/details?id=in.shubhameng.portal)) for 150+ employees · PostgreSQL + Row-Level Security · GST reconciliation recovered **₹74,071** |
+| **App Dev Contributor (Architecture & Backend)** | Vyanx | Jun – Sep 2026 | React Native app for a BLE wearable, [live on Google Play](https://play.google.com/store/apps/details?id=com.vyanx) · native SDK module · backoff reconnect · 🏅 Certificate of Recognition |
+| **Associate Software Engineer Intern** | Mphasis | Mar – May 2026 | Python forecasting pipelines with Random Forest & Linear Regression · hours → minutes |
 
 ---
 
-## Contact
+### 🧪 Featured projects
 
-[roshanhere03@gmail.com](mailto:roshanhere03@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/roshan-kumar-6398bb227/) &nbsp;·&nbsp; [GitHub](https://github.com/roshankumar1204) &nbsp;·&nbsp; +91 73688 27906
+<details open>
+<summary><b>📊 AI Spend Observability</b> · <a href="https://ai-usage-ledger.vercel.app/">Live</a></summary>
+
+> One trustworthy number for AI cost, usage and identity across ChatGPT, Copilot and Cursor.
+
+- **Canonical schema**: every vendor maps into one `AIUsageEvent`; a new vendor is one parser file
+- **Deterministic dedup**: hashed `dedup_key`, so a re-delivered event is never double-counted
+- **Late-cost backfill**: billing lag patches the existing row instead of creating a duplicate
+- **Drift detection**: a silent vendor field rename raises `DRIFT_DETECTED` instead of writing zeros
+- **Proof-based identity**: accounts are linked only on recorded proof, never a fuzzy guess
+- **Snapshot regression tests**: fixing one parser can't silently break another
+
+`FastAPI` `PostgreSQL` `React` `TypeScript` `TanStack Query` `Recharts`
+</details>
+
+<details>
+<summary><b>🤟 ISL Translator</b>: Indian Sign Language → Hindi · <a href="https://github.com/roshankumar1204/ISL">Repo</a></summary>
+
+```
+Video → MediaPipe Holistic (30 × 258) → BiLSTM 256/128 → ISL word → Gemini → Hindi text + speech
+```
+- Stacked bidirectional LSTM in TensorFlow / Keras, Adam, sparse categorical cross-entropy
+- Handles variable FPS and video length; Gradio UI for webcam or upload
+
+`TensorFlow` `MediaPipe` `OpenCV` `Gemini` `Gradio`
+</details>
+
+<details>
+<summary><b>🌐 Cloner</b>: any website → clean HTML / React + Tailwind · <a href="https://cloner-256999128320.asia-south1.run.app/">Live</a></summary>
+
+- Shared headless browser with per-job contexts, a concurrency cap and auto-restart
+- Live progress over Server-Sent Events; pixelmatch visual diff to check the clone
+- A 10-page site in under 2 minutes on Google Cloud Run
+
+`Node.js` `Express` `Puppeteer` `Gemini` `Docker` `Cloud Run`
+</details>
+
+<details>
+<summary><b>🎬 Timeline Editor</b>: agentic AI video editor · <a href="https://github.com/roshankumar1204/timiline_video-editor/">Repo</a></summary>
+
+- LLM agent finds transcript context with embeddings search (RAG) and issues structured tool calls
+- Lamport-timestamped op-log keeps edits idempotent under concurrency; pytest checks determinism
+
+`React` `FastAPI` `LangChain` `RAG`
+</details>
+
+<details>
+<summary><b>🔀 Workflow Automation Platform</b> · <a href="https://vectorshift-tau.vercel.app/">Live</a></summary>
+
+- Drag-and-drop pipeline canvas built with React Flow
+- FastAPI backend validates DAGs with DFS cycle detection (3-state tracking); returns node/edge counts and DAG status on every save
+
+`React` `React Flow` `FastAPI` `Tailwind CSS`
+</details>
+
+---
+
+### 📈 GitHub stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=roshankumar1204&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roshankumar1204&layout=compact&hide_border=true&theme=tokyonight" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=roshankumar1204&hide_border=true&theme=tokyonight" />
+</div>
+
+---
+
+<div align="center">
+
+**🎓 MCA** · Presidency University, Bengaluru · 2026 · CGPA 8.6 &nbsp;|&nbsp; **BCA** · Amity University, Ranchi · 2024 · CGPA 7.65
+<br/>
+**📜** AWS SimuLearn: Cloud Practitioner · Java (HackerRank)
+
+<br/>
+
+💬 *Open to GenAI, AI Engineer and Full-Stack roles. Let's build something real.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=90&section=footer" />
+
+</div>
